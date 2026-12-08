@@ -1,0 +1,211 @@
+/* Site navigation shared by Home, Eye Candy, and About. */
+
+.navigation-layout.navigation-social-link,.navigation-layout .navigation-social-link {
+  display: block;
+}
+
+.navigation-layout.navigation {
+  flex-flow: row;
+  place-content: center space-between;
+  align-items: center;
+  width: 1200px;
+  height: 92px;
+  padding: 32px 20px 24px;
+  display: flex;
+  position: relative;
+  overflow: visible;
+}
+
+.navigation-layout .navigation-brand-area {
+  flex-flow: row;
+  flex: none;
+  place-content: center flex-start;
+  align-items: center;
+  gap: 10px;
+  width: 184px;
+  height: min-content;
+  padding: 0;
+  display: flex;
+  position: relative;
+  overflow: visible;
+}
+
+.navigation-layout .navigation-brand-wrap {
+  flex-flow: row;
+  flex: none;
+  place-content: center flex-start;
+  align-items: center;
+  gap: 10px;
+  width: min-content;
+  height: 48px;
+  padding: 0;
+  display: flex;
+  position: relative;
+  overflow: visible;
+}
+
+.navigation-layout .navigation-brand,.navigation-layout .navigation-home,.navigation-layout .navigation-gallery,.navigation-layout .navigation-about,.navigation-layout .navigation-resume {
+  white-space: pre;
+  flex: none;
+  width: auto;
+  height: auto;
+  position: relative;
+}
+
+.navigation-layout .navigation-pill {
+  flex-flow: row;
+  flex: none;
+  place-content: center flex-start;
+  align-items: center;
+  gap: 0;
+  width: min-content;
+  height: 48px;
+  padding: 4px 16px;
+  display: flex;
+  position: relative;
+  overflow: visible;
+}
+
+.navigation-layout .navigation-home-area,.navigation-layout .navigation-gallery-area,.navigation-layout .navigation-about-area,.navigation-layout .navigation-resume-area {
+  flex-flow: row;
+  flex: none;
+  place-content: center;
+  align-items: center;
+  gap: 0;
+  width: min-content;
+  height: min-content;
+  padding: 5px 10px;
+  display: flex;
+  position: relative;
+  overflow: visible;
+}
+
+.navigation-layout .navigation-social-area {
+  flex-flow: row;
+  flex: none;
+  place-content: center flex-start;
+  align-items: center;
+  gap: 10px;
+  width: min-content;
+  height: min-content;
+  padding: 0;
+  display: flex;
+  position: relative;
+  overflow: visible;
+}
+
+.navigation-layout .navigation-social-links {
+  flex-flow: row;
+  flex: none;
+  place-content: center flex-start;
+  align-items: center;
+  gap: 20px;
+  width: min-content;
+  height: min-content;
+  padding: 0;
+  display: flex;
+  position: relative;
+  overflow: visible;
+}
+
+.navigation-layout .navigation-linkedin-wrap {
+  flex: none;
+  width: 48px;
+  height: 48px;
+  position: relative;
+  overflow: visible;
+}
+
+.navigation-layout .navigation-linkedin {
+  aspect-ratio: .977881;
+  height: var(--portfolio-aspect-ratio-supported,25px);
+  flex: none;
+  width: 24px;
+  text-decoration: none;
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  overflow: visible;
+}
+
+.navigation-layout .navigation-twitter,.navigation-layout .navigation-email,.navigation-layout .framer-zjc0t6 {
+  flex: none;
+  width: 48px;
+  height: 48px;
+  text-decoration: none;
+  position: relative;
+  overflow: visible;
+}
+
+.navigation-layout .navigation-twitter-icon {
+  aspect-ratio: 1;
+  height: var(--portfolio-aspect-ratio-supported,27px);
+  flex: none;
+  width: 24px;
+  position: absolute;
+  top: 50%;
+  left: 50%;
+}
+
+.navigation-layout .navigation-email-icon,.navigation-layout .framer-wi3tbp-container {
+  aspect-ratio: 1;
+  height: var(--portfolio-aspect-ratio-supported,27px);
+  flex: none;
+  width: 24px;
+  position: absolute;
+  top: 52%;
+  left: 50%;
+}
+
+.navigation-layout.framer-v-1riclow .navigation-brand-area {
+  justify-content: center;
+  gap: 0;
+  width: min-content;
+}
+
+.navigation-layout.framer-v-1riclow .navigation-social-area {
+  justify-content: center;
+  gap: 0;
+}
+
+.navigation-layout.framer-v-1teq2vw.navigation {
+  justify-content: center;
+  gap: 0;
+  width: 726px;
+  padding: 0;
+}
+
+.navigation-layout.framer-v-1qrinfm .navigation-pill {
+  order: 2;
+}
+
+.navigation-layout.framer-v-1qrinfm .navigation-social-area {
+  order: 3;
+}
+
+.navigation-layout.framer-v-1qrinfm .framer-zjc0t6 {
+  order: 1;
+}
+
+.navigation-component .navigation-text-style:not(.rich-text-wrapper),.navigation-component .navigation-text-style.rich-text-wrapper a {
+  --portfolio-link-current-text-color: #111;
+  --portfolio-link-hover-text-color: #0065bd;
+  --portfolio-link-hover-text-decoration: none;
+  --portfolio-link-text-color: #999;
+  --portfolio-link-text-decoration: none;
+}
+
+.navigation-layout[data-border=true]:after,.navigation-layout [data-border=true]:after {
+  content: "";
+  border-width: var(--border-top-width,0) var(--border-right-width,0) var(--border-bottom-width,0) var(--border-left-width,0);
+  border-color: var(--border-color,none);
+  border-style: var(--border-style,none);
+  box-sizing: border-box;
+  border-radius: inherit;
+  pointer-events: none;
+  width: 100%;
+  height: 100%;
+  position: absolute;
+  top: 0;
+  left: 0;
+}

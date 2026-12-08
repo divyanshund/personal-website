@@ -1,0 +1,134 @@
+.icon {
+  display: block;
+  width: 100%;
+  height: 100%;
+  background-color: var(--icon-color);
+  mask: var(--icon-image) center / contain no-repeat;
+}
+
+[data-animation] > svg {
+  display: block;
+}
+
+.framer-badge {
+  position: fixed;
+  z-index: 20;
+  right: 20px;
+  bottom: 20px;
+  display: flex;
+  align-items: center;
+  gap: 7px;
+  height: 37px;
+  padding: 0 11px 0 8px;
+  border: 1px solid #0000000a;
+  border-radius: 11px;
+  background: #fff;
+  box-shadow: 0 2px 6px -3px #00000025;
+  color: #000;
+  font: 600 12px/1 Inter, sans-serif;
+  text-decoration: none;
+  white-space: nowrap;
+}
+
+/* The four photos stack when the pointer enters the portrait. */
+.portrait-card-top { rotate: -1deg; }
+.portrait-card-middle { rotate: -6deg; }
+.portrait-card-bottom { rotate: -11deg; }
+.portrait-card-front {
+  --portrait-shadow: 0 17px 30px rgba(195, 128, 209, .26);
+  rotate: 5deg;
+}
+
+.hero-portrait > div {
+  transition: left 400ms ease, top 400ms ease, rotate 400ms ease, box-shadow 400ms ease;
+}
+
+.hero-portrait:hover > div {
+  rotate: 0deg;
+}
+
+.hero-portrait:hover .portrait-card-front {
+  --portrait-shadow: none;
+}
+
+.dunzo-cover {
+  transition: box-shadow 350ms ease;
+}
+
+.dunzo-cover:hover {
+  box-shadow: 0 10px 38px rgba(28, 236, 161, .31);
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  [data-reveal] {
+    transition: opacity 500ms ease, scale 550ms cubic-bezier(.19, 1, .22, 1),
+      translate 650ms cubic-bezier(.19, 1, .22, 1), rotate 650ms ease;
+  }
+
+  [data-reveal].awaiting-reveal {
+    opacity: 0;
+  }
+
+  [data-reveal="scale"].awaiting-reveal {
+    scale: .8;
+  }
+
+  [data-reveal="slide"].awaiting-reveal {
+    translate: 0 150px;
+  }
+
+  [data-reveal="flip"].awaiting-reveal {
+    opacity: 1;
+    rotate: x -180deg;
+  }
+
+  [data-entrance] {
+    animation: enter 650ms cubic-bezier(.19, 1, .22, 1) both;
+  }
+
+  [data-entrance][data-reveal="scale"] {
+    --entrance-scale: .9;
+  }
+
+  .about-heading[data-entrance],
+  .about-portrait[data-entrance] {
+    animation-duration: 500ms;
+    animation-timing-function: cubic-bezier(.12, .23, .5, 1);
+  }
+
+  .about-heading[data-entrance][data-reveal="scale"] {
+    --entrance-scale: .8;
+  }
+
+  .about-portrait[data-entrance][data-reveal="scale"] {
+    --entrance-scale: .5;
+    animation-delay: 400ms;
+  }
+
+  [data-entrance][data-reveal="slide"] {
+    --entrance-distance: 150px;
+  }
+
+  [data-entrance][data-reveal="nav"] {
+    --entrance-distance: -60px;
+  }
+
+  @keyframes enter {
+    from {
+      opacity: 0;
+      translate: 0 var(--entrance-distance, 0px);
+      scale: var(--entrance-scale, 1);
+    }
+
+    to {
+      opacity: 1;
+      translate: 0 0;
+      scale: 1;
+    }
+  }
+}
+
+:focus-visible {
+  outline: 2px solid #6c5f9c;
+  outline-offset: 4px;
+}

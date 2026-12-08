@@ -1,0 +1,1682 @@
+.dunzo-layout [data-border=true]:after {
+  content: "";
+  border-width: var(--border-top-width,0) var(--border-right-width,0) var(--border-bottom-width,0) var(--border-left-width,0);
+  border-color: var(--border-color,none);
+  border-style: var(--border-style,none);
+  box-sizing: border-box;
+  border-radius: inherit;
+  pointer-events: none;
+  width: 100%;
+  height: 100%;
+  position: absolute;
+  top: 0;
+  left: 0;
+}
+
+@supports (aspect-ratio:1) {
+  body {
+    --portfolio-aspect-ratio-supported: auto;
+  }
+}
+
+.dunzo-body {
+  background: #fff;
+}
+
+.dunzo-layout .dunzo-layout-4 {
+  display: block;
+}
+
+.dunzo-layout .dunzo-page {
+  background-color: #fff;
+  flex-flow: column;
+  place-content: center;
+  align-items: center;
+  gap: 0;
+  width: 1512px;
+  height: min-content;
+  padding: 120px 0 200px;
+  display: flex;
+  position: relative;
+  overflow: hidden;
+}
+
+.dunzo-layout .dunzo-navigation {
+  z-index: 1;
+  background: linear-gradient(#fff0 0% 100%);
+  flex-flow: row;
+  flex: none;
+  place-content: flex-start space-between;
+  align-items: flex-start;
+  width: 1512px;
+  height: min-content;
+  padding: 24px 20px;
+  display: flex;
+  position: fixed;
+  top: 20px;
+  left: 50%;
+  overflow: visible;
+  transform: translate(-50%)perspective(1200px);
+}
+
+.dunzo-layout .framer-wpg3k1 {
+  flex-flow: row;
+  flex: none;
+  place-content: center flex-start;
+  align-items: center;
+  gap: 10px;
+  width: 184px;
+  height: min-content;
+  padding: 0;
+  display: flex;
+  position: relative;
+  overflow: visible;
+}
+
+.dunzo-layout .dunzo-home-link,.dunzo-layout .dunzo-email-link {
+  background-color: #fff;
+  border-radius: 30px;
+  flex: none;
+  width: 48px;
+  height: 48px;
+  text-decoration: none;
+  position: relative;
+  overflow: visible;
+  box-shadow: 0 6px 14px #21222c26;
+}
+
+.dunzo-layout .dunzo-media-container,.dunzo-layout .dunzo-media-container-4 {
+  aspect-ratio: 1;
+  height: var(--portfolio-aspect-ratio-supported,27px);
+  flex: none;
+  width: 24px;
+  position: absolute;
+  top: calc(52.0833% - 13.5px);
+  left: calc(50% - 12px);
+}
+
+.dunzo-layout .dunzo-layout-5 {
+  flex-flow: row;
+  flex: none;
+  place-content: center flex-start;
+  align-items: center;
+  gap: 10px;
+  width: min-content;
+  height: min-content;
+  padding: 0;
+  display: flex;
+  position: relative;
+  overflow: visible;
+}
+
+.dunzo-layout .dunzo-layout-6 {
+  flex-flow: row;
+  flex: none;
+  place-content: center flex-start;
+  align-items: center;
+  gap: 20px;
+  width: min-content;
+  height: min-content;
+  padding: 0;
+  display: flex;
+  position: relative;
+  overflow: visible;
+}
+
+.dunzo-layout .dunzo-layout-7 {
+  border-radius: 48px;
+  flex: none;
+  width: 48px;
+  height: 48px;
+  position: relative;
+  overflow: visible;
+}
+
+.dunzo-layout .dunzo-media-container-2 {
+  aspect-ratio: 1;
+  height: var(--portfolio-aspect-ratio-supported,27px);
+  opacity: 0;
+  flex: none;
+  width: 24px;
+  position: absolute;
+  top: calc(50% - 13.5px);
+  left: calc(50% - 12px);
+}
+
+.dunzo-layout .dunzo-twitter-link {
+  border-radius: 48px;
+  flex: none;
+  width: 48px;
+  height: 48px;
+  text-decoration: none;
+  position: relative;
+  overflow: visible;
+}
+
+.dunzo-layout .dunzo-media-container-3 {
+  aspect-ratio: 1;
+  height: var(--portfolio-aspect-ratio-supported,27px);
+  flex: none;
+  width: 24px;
+  position: absolute;
+  top: calc(50% - 13.5px);
+  left: calc(50% - 12px);
+}
+
+.dunzo-layout .dunzo-body-2 {
+  flex-flow: column;
+  flex: none;
+  place-content: center flex-start;
+  align-items: center;
+  gap: 150px;
+  width: 1512px;
+  height: min-content;
+  padding: 100px 0 0;
+  display: flex;
+  position: relative;
+  overflow: visible;
+}
+
+.dunzo-layout .dunzo-heading {
+  flex-flow: column;
+  flex: none;
+  place-content: center;
+  align-items: center;
+  gap: 36px;
+  width: 1072px;
+  height: min-content;
+  padding: 0;
+  display: flex;
+  position: relative;
+  overflow: visible;
+}
+
+.dunzo-layout .dunzo-top-content {
+  flex-flow: column;
+  flex: none;
+  place-content: center flex-start;
+  align-items: center;
+  gap: 36px;
+  width: min-content;
+  height: min-content;
+  padding: 0;
+  display: flex;
+  position: relative;
+  overflow: visible;
+}
+
+.dunzo-layout .dunzo-group {
+  border-radius: 26px;
+  flex: none;
+  width: 88px;
+  height: 88px;
+  position: relative;
+  overflow: visible;
+  box-shadow: 0 8px 20px #07feb952;
+}
+
+.dunzo-layout .dunzo-rectangle-8 {
+  aspect-ratio: 1;
+  height: var(--portfolio-aspect-ratio-supported,88px);
+  background: linear-gradient(217.488deg,#02fea5 0%,#18fdfd 100%);
+  border-radius: 22px;
+  flex: none;
+  width: 88px;
+  position: absolute;
+  top: 0;
+  left: 0;
+  overflow: hidden;
+  transform: perspective(1200px);
+}
+
+.dunzo-layout .dunzo-app-icon {
+  flex: none;
+  width: 44px;
+  height: 44px;
+  position: absolute;
+  top: 22px;
+  left: 22px;
+  overflow: hidden;
+}
+
+.dunzo-layout .dunzo-layout-8,.dunzo-layout .dunzo-top-subtext {
+  --portfolio-paragraph-spacing: 0px;
+  white-space: pre-wrap;
+  word-break: break-word;
+  word-wrap: break-word;
+  flex: none;
+  width: 720px;
+  height: auto;
+  position: relative;
+  overflow: hidden;
+}
+
+.dunzo-layout .dunzo-track-header-image-02 {
+  aspect-ratio: 2.1;
+  height: var(--portfolio-aspect-ratio-supported,720px);
+  flex: none;
+  width: 1512px;
+  position: relative;
+  overflow: hidden;
+}
+
+.dunzo-layout .dunzo-track-acceptance-03 {
+  flex: none;
+  position: absolute;
+  inset: -48px 1683px 352px -405px;
+  overflow: hidden;
+}
+
+.dunzo-layout .dunzo-square {
+  background-color: #f5f9fc;
+  flex: none;
+  width: 293px;
+  height: 209px;
+  position: absolute;
+  top: calc(50.8333% - 104.5px);
+  left: 74px;
+  overflow: hidden;
+}
+
+.dunzo-layout .dunzo-media-container-5 {
+  flex: none;
+  width: 292px;
+  height: 205px;
+  position: absolute;
+  top: calc(46.9444% - 102.5px);
+  left: 75px;
+}
+
+.dunzo-layout .dunzo-track-image-04 {
+  flex: none;
+  width: 294px;
+  height: 138px;
+  position: absolute;
+  bottom: 12px;
+  left: 430px;
+}
+
+.dunzo-layout .dunzo-team-and-role {
+  flex-flow: row;
+  flex: none;
+  place-content: flex-start;
+  align-items: flex-start;
+  gap: 48px;
+  width: min-content;
+  height: min-content;
+  padding: 0;
+  display: flex;
+  position: relative;
+  overflow: visible;
+}
+
+.dunzo-layout .dunzo-layout-9,.dunzo-layout .dunzo-layout-11 {
+  flex-flow: column;
+  flex: none;
+  place-content: flex-start;
+  align-items: flex-start;
+  gap: 8px;
+  width: min-content;
+  height: min-content;
+  padding: 0;
+  display: flex;
+  position: relative;
+  overflow: visible;
+}
+
+.dunzo-layout .dunzo-my-role,.dunzo-layout .dunzo-team {
+  --portfolio-font-family: "Gilroy Semibold", serif;
+  --portfolio-font-size: 20px;
+  --portfolio-font-style: normal;
+  --portfolio-font-weight: 400;
+  --portfolio-letter-spacing: 0px;
+  --portfolio-line-height: 130%;
+  --portfolio-text-alignment: center;
+  --portfolio-text-color: #7e7e7e;
+  --portfolio-text-decoration: none;
+  --portfolio-text-transform: none;
+  white-space: pre;
+  flex: none;
+  width: auto;
+  height: auto;
+  position: relative;
+  overflow: visible;
+}
+
+.dunzo-layout .dunzo-layout-10 {
+  --portfolio-paragraph-spacing: 0px;
+  white-space: pre-wrap;
+  word-break: break-word;
+  word-wrap: break-word;
+  flex: none;
+  width: 502px;
+  height: auto;
+  position: relative;
+  overflow: hidden;
+}
+
+.dunzo-layout .dunzo-layout-12 {
+  --portfolio-paragraph-spacing: 0px;
+  white-space: pre-wrap;
+  word-break: break-word;
+  word-wrap: break-word;
+  flex: none;
+  width: 522px;
+  height: auto;
+  position: relative;
+  overflow: hidden;
+}
+
+.dunzo-layout .dunzo-sneak-peek {
+  flex-flow: column;
+  flex: none;
+  place-content: center;
+  align-items: center;
+  gap: 44px;
+  width: 1070px;
+  height: min-content;
+  padding: 0;
+  display: flex;
+  position: relative;
+  overflow: hidden;
+}
+
+.dunzo-layout .dunzo-heading-2,.dunzo-layout .dunzo-heading-3,.dunzo-layout .dunzo-heading-4,.dunzo-layout .dunzo-heading-5,.dunzo-layout .dunzo-heading-6,.dunzo-layout .dunzo-heading-7,.dunzo-layout .dunzo-heading-8 {
+  --portfolio-paragraph-spacing: 0px;
+  white-space: pre-wrap;
+  word-break: break-word;
+  word-wrap: break-word;
+  flex: none;
+  width: 1070px;
+  height: auto;
+  position: relative;
+  overflow: hidden;
+}
+
+.dunzo-layout .dunzo-layout-13 {
+  border-radius: 40px;
+  flex: none;
+  width: 830px;
+  height: 468px;
+  position: relative;
+  overflow: hidden;
+}
+
+.dunzo-layout .dunzo-media-container-6 {
+  flex: none;
+  height: 467px;
+  position: absolute;
+  top: calc(50% - 233.5px);
+  left: 0;
+  right: 0;
+}
+
+.dunzo-layout .dunzo-problem,.dunzo-layout .dunzo-why-is-it-a-problem {
+  flex-flow: column;
+  flex: none;
+  place-content: center flex-start;
+  align-items: center;
+  gap: 88px;
+  width: 1072px;
+  height: min-content;
+  padding: 0;
+  display: flex;
+  position: relative;
+  overflow: visible;
+}
+
+.dunzo-layout .dunzo-layout-14,.dunzo-layout .dunzo-layout-17,.dunzo-layout .dunzo-layout-121,.dunzo-layout .dunzo-layout-125 {
+  flex-flow: column;
+  flex: none;
+  place-content: center flex-start;
+  align-items: center;
+  gap: 20px;
+  width: min-content;
+  height: min-content;
+  padding: 0;
+  display: flex;
+  position: relative;
+  overflow: visible;
+}
+
+.dunzo-layout .dunzo-layout-15,.dunzo-layout .dunzo-layout-18,.dunzo-layout .dunzo-layout-21,.dunzo-layout .dunzo-layout-23,.dunzo-layout .dunzo-layout-28,.dunzo-layout .dunzo-layout-31,.dunzo-layout .dunzo-layout-35,.dunzo-layout .dunzo-layout-42,.dunzo-layout .dunzo-layout-43,.dunzo-layout .dunzo-layout-45,.dunzo-layout .dunzo-layout-46,.dunzo-layout .dunzo-layout-56,.dunzo-layout .dunzo-layout-60,.dunzo-layout .dunzo-layout-65,.dunzo-layout .dunzo-layout-67,.dunzo-layout .dunzo-layout-72,.dunzo-layout .dunzo-layout-73,.dunzo-layout .dunzo-layout-75,.dunzo-layout .dunzo-layout-78,.dunzo-layout .dunzo-layout-80,.dunzo-layout .dunzo-layout-83,.dunzo-layout .dunzo-layout-87,.dunzo-layout .dunzo-layout-95,.dunzo-layout .dunzo-layout-98,.dunzo-layout .dunzo-layout-106,.dunzo-layout .dunzo-layout-110,.dunzo-layout .dunzo-layout-111,.dunzo-layout .dunzo-layout-114,.dunzo-layout .dunzo-layout-119,.dunzo-layout .dunzo-layout-120,.dunzo-layout .dunzo-layout-122,.dunzo-layout .dunzo-layout-128 {
+  --portfolio-paragraph-spacing: 0px;
+  white-space: pre-wrap;
+  word-break: break-word;
+  word-wrap: break-word;
+  flex: none;
+  width: 1072px;
+  height: auto;
+  position: relative;
+  overflow: hidden;
+}
+
+.dunzo-layout .dunzo-track-image-05 {
+  filter: drop-shadow(0 12px 16px #15202b30);
+  aspect-ratio: 2.86766;
+  height: var(--portfolio-aspect-ratio-supported,254px);
+  flex: none;
+  width: 728px;
+  position: relative;
+  overflow: visible;
+}
+
+.dunzo-layout .dunzo-layout-16 {
+  flex-flow: column;
+  flex: none;
+  place-content: center;
+  align-items: center;
+  gap: 10px;
+  width: min-content;
+  height: 220px;
+  padding: 0;
+  display: flex;
+  position: relative;
+  overflow: hidden;
+}
+
+.dunzo-layout .dunzo-waiting-for-the-order-to {
+  --portfolio-font-family: "Gilroy Semibold", serif;
+  --portfolio-font-size: 44px;
+  --portfolio-font-style: normal;
+  --portfolio-font-weight: 400;
+  --portfolio-letter-spacing: 0px;
+  --portfolio-line-height: 130%;
+  --portfolio-text-alignment: center;
+  --portfolio-text-color: #219653;
+  --portfolio-text-decoration: none;
+  --portfolio-text-transform: none;
+  white-space: pre-wrap;
+  word-break: break-word;
+  word-wrap: break-word;
+  flex: none;
+  width: 944px;
+  height: auto;
+  position: relative;
+  overflow: hidden;
+}
+
+.dunzo-layout .dunzo-layout-19 {
+  flex: none;
+  width: 616px;
+  height: 298px;
+  position: relative;
+  overflow: hidden;
+}
+
+.dunzo-layout .dunzo-layout-20 {
+  --portfolio-paragraph-spacing: 0px;
+  white-space: pre;
+  flex: none;
+  width: auto;
+  height: auto;
+  position: absolute;
+  bottom: 0;
+  left: 50%;
+  overflow: visible;
+  transform: translate(-50%);
+}
+
+.dunzo-layout .dunzo-customer-thoughts,.dunzo-layout .dunzo-layout-22,.dunzo-layout .dunzo-layout-27,.dunzo-layout .dunzo-layout-30,.dunzo-layout .dunzo-layout-40,.dunzo-layout .dunzo-layout-44,.dunzo-layout .dunzo-layout-53,.dunzo-layout .dunzo-layout-70,.dunzo-layout .dunzo-layout-74,.dunzo-layout .dunzo-layout-117 {
+  flex-flow: column;
+  flex: none;
+  place-content: center;
+  align-items: center;
+  gap: 48px;
+  width: 1072px;
+  height: min-content;
+  padding: 0;
+  display: flex;
+  position: relative;
+  overflow: hidden;
+}
+
+.dunzo-layout .dunzo-thoughts {
+  flex: none;
+  width: 1022px;
+  height: 657px;
+  position: relative;
+  overflow: hidden;
+  transform: perspective(1200px);
+}
+
+.dunzo-layout .dunzo-track-image-06 {
+  aspect-ratio: 1.50151;
+  height: var(--portfolio-aspect-ratio-supported,681px);
+  flex: none;
+  position: absolute;
+  top: -23px;
+  left: 0;
+  right: 0;
+  overflow: visible;
+}
+
+.dunzo-layout .dunzo-track-image-07 {
+  aspect-ratio: 1.35049;
+  height: var(--portfolio-aspect-ratio-supported,320px);
+  flex: none;
+  width: 431px;
+  position: relative;
+  overflow: visible;
+}
+
+.dunzo-layout .dunzo-design-quote {
+  --portfolio-paragraph-spacing: 0px;
+  white-space: pre;
+  flex: none;
+  width: auto;
+  height: auto;
+  position: relative;
+  overflow: visible;
+  transform: perspective(1200px);
+}
+
+.dunzo-layout .dunzo-layout-24,.dunzo-layout .dunzo-layout-26,.dunzo-layout .dunzo-layout-38,.dunzo-layout .dunzo-layout-39,.dunzo-layout .dunzo-layout-68,.dunzo-layout .dunzo-layout-69 {
+  flex-flow: column;
+  flex: none;
+  place-content: center;
+  align-items: center;
+  gap: 88px;
+  width: 1072px;
+  height: min-content;
+  padding: 0;
+  display: flex;
+  position: relative;
+  overflow: hidden;
+}
+
+.dunzo-layout .dunzo-layout-25 {
+  flex-flow: column;
+  flex: none;
+  place-content: center;
+  align-items: center;
+  gap: 20px;
+  width: 1072px;
+  height: min-content;
+  padding: 0;
+  display: flex;
+  position: relative;
+  overflow: hidden;
+}
+
+.dunzo-layout .dunzo-layout-29 {
+  flex: none;
+  width: 546px;
+  height: 273px;
+  position: relative;
+  overflow: hidden;
+}
+
+.dunzo-layout .dunzo-track-image-08 {
+  aspect-ratio: 1.39273;
+  width: var(--portfolio-aspect-ratio-supported,623px);
+  flex: none;
+  position: absolute;
+  top: 0;
+  bottom: -174px;
+  right: -77px;
+  overflow: visible;
+}
+
+.dunzo-layout .dunzo-layout-32 {
+  flex: none;
+  width: 852px;
+  height: 474px;
+  position: relative;
+  overflow: hidden;
+}
+
+.dunzo-layout .dunzo-track-image-09 {
+  aspect-ratio: 1.6;
+  height: var(--portfolio-aspect-ratio-supported,533px);
+  flex: none;
+  position: absolute;
+  bottom: -35px;
+  left: 0;
+  right: 0;
+  overflow: visible;
+}
+
+.dunzo-layout .dunzo-layout-33 {
+  flex-flow: column;
+  flex: none;
+  place-content: center;
+  align-items: center;
+  gap: 48px;
+  width: 1073px;
+  height: min-content;
+  padding: 0;
+  display: flex;
+  position: relative;
+  overflow: hidden;
+}
+
+.dunzo-layout .dunzo-layout-34,.dunzo-layout .dunzo-layout-47 {
+  flex-flow: column;
+  flex: none;
+  place-content: center;
+  align-items: center;
+  gap: 12px;
+  width: 1072px;
+  height: min-content;
+  padding: 0;
+  display: flex;
+  position: relative;
+  overflow: hidden;
+}
+
+.dunzo-layout .dunzo-layout-36 {
+  flex: none;
+  width: 540px;
+  height: 607px;
+  position: relative;
+  overflow: hidden;
+}
+
+.dunzo-layout .dunzo-track-image-10 {
+  aspect-ratio: 1.00272;
+  height: var(--portfolio-aspect-ratio-supported,539px);
+  flex: none;
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  overflow: visible;
+}
+
+.dunzo-layout .dunzo-layout-37 {
+  flex-flow: column;
+  flex: none;
+  place-content: center flex-start;
+  align-items: center;
+  gap: 32px;
+  width: 1072px;
+  height: min-content;
+  padding: 0;
+  display: flex;
+  position: relative;
+  overflow: hidden;
+}
+
+.dunzo-layout .dunzo-layout-41,.dunzo-layout .dunzo-layout-71,.dunzo-layout .dunzo-layout-109,.dunzo-layout .dunzo-layout-118 {
+  flex-flow: column;
+  flex: none;
+  place-content: center;
+  align-items: center;
+  gap: 8px;
+  width: 1072px;
+  height: min-content;
+  padding: 0;
+  display: flex;
+  position: relative;
+  overflow: hidden;
+}
+
+.dunzo-layout .dunzo-old-design {
+  flex: none;
+  width: 997px;
+  height: 561px;
+  position: relative;
+  overflow: hidden;
+}
+
+.dunzo-layout .dunzo-track-image-11 {
+  aspect-ratio: 1.6;
+  height: var(--portfolio-aspect-ratio-supported,623px);
+  flex: none;
+  position: absolute;
+  top: -40px;
+  left: 0;
+  right: 0;
+  overflow: visible;
+}
+
+.dunzo-layout .dunzo-human-vibe {
+  flex: none;
+  width: 908px;
+  height: 562px;
+  position: relative;
+  overflow: hidden;
+}
+
+.dunzo-layout .dunzo-track-image-12 {
+  aspect-ratio: 1.86473;
+  height: var(--portfolio-aspect-ratio-supported,487px);
+  flex: none;
+  position: absolute;
+  top: calc(48.2206% - 243.5px);
+  left: 0;
+  right: 0;
+  overflow: visible;
+}
+
+.dunzo-layout .dunzo-track-image-13 {
+  aspect-ratio: 2.92902;
+  height: var(--portfolio-aspect-ratio-supported,366px);
+  flex: none;
+  width: 100%;
+  position: relative;
+  overflow: visible;
+}
+
+.dunzo-layout .dunzo-layout-48,.dunzo-layout .dunzo-layout-52,.dunzo-layout .dunzo-layout-59,.dunzo-layout .dunzo-layout-63,.dunzo-layout .dunzo-layout-90,.dunzo-layout .dunzo-layout-93,.dunzo-layout .dunzo-layout-101,.dunzo-layout .dunzo-layout-104 {
+  --portfolio-paragraph-spacing: 0px;
+  white-space: pre;
+  flex: none;
+  width: auto;
+  height: auto;
+  position: relative;
+  overflow: visible;
+}
+
+.dunzo-layout .dunzo-layout-49 {
+  flex-flow: column;
+  flex: none;
+  place-content: center;
+  align-items: center;
+  gap: 10px;
+  width: min-content;
+  height: 346px;
+  padding: 0;
+  display: flex;
+  position: relative;
+  overflow: hidden;
+}
+
+.dunzo-layout .dunzo-layout-50,.dunzo-layout .dunzo-layout-77 {
+  --portfolio-paragraph-spacing: 0px;
+  white-space: pre-wrap;
+  word-break: break-word;
+  word-wrap: break-word;
+  flex: none;
+  width: 760px;
+  height: auto;
+  position: relative;
+  overflow: hidden;
+}
+
+.dunzo-layout .dunzo-layout-51,.dunzo-layout .dunzo-layout-79 {
+  flex-flow: column;
+  flex: none;
+  place-content: center;
+  align-items: center;
+  gap: 32px;
+  width: 1072px;
+  height: min-content;
+  padding: 0;
+  display: flex;
+  position: relative;
+  overflow: hidden;
+}
+
+.dunzo-layout .dunzo-track-image-14 {
+  aspect-ratio: 2.00693;
+  height: var(--portfolio-aspect-ratio-supported,520px);
+  flex: none;
+  width: 1043px;
+  position: relative;
+  overflow: visible;
+}
+
+.dunzo-layout .dunzo-layout-54 {
+  flex-flow: row;
+  flex: none;
+  place-content: center space-evenly;
+  align-items: center;
+  width: 966px;
+  height: 336px;
+  padding: 0;
+  display: flex;
+  position: relative;
+  overflow: hidden;
+}
+
+.dunzo-layout .dunzo-layout-55 {
+  --portfolio-paragraph-spacing: 0px;
+  white-space: pre-wrap;
+  word-break: break-word;
+  word-wrap: break-word;
+  flex: none;
+  width: 966px;
+  height: auto;
+  position: relative;
+  overflow: hidden;
+}
+
+.dunzo-layout .dunzo-layout-57 {
+  flex-flow: column;
+  flex: none;
+  place-content: center flex-start;
+  align-items: center;
+  gap: 0;
+  width: 1123px;
+  height: 584px;
+  padding: 0;
+  display: flex;
+  position: relative;
+  overflow: hidden;
+}
+
+.dunzo-layout .dunzo-layout-58 {
+  flex: none;
+  width: 1123px;
+  height: 484px;
+  position: relative;
+  overflow: hidden;
+}
+
+.dunzo-layout .dunzo-track-image-15 {
+  aspect-ratio: 2.07553;
+  width: var(--portfolio-aspect-ratio-supported,1086px);
+  flex: none;
+  position: absolute;
+  top: -19px;
+  bottom: -20px;
+  left: calc(50.3117% - 542.5px);
+  overflow: visible;
+}
+
+.dunzo-layout .dunzo-layout-61 {
+  flex-flow: column;
+  flex: none;
+  place-content: center flex-end;
+  align-items: center;
+  gap: 0;
+  width: 1123px;
+  height: 420px;
+  padding: 0;
+  display: flex;
+  position: relative;
+  overflow: hidden;
+}
+
+.dunzo-layout .dunzo-layout-62 {
+  flex: none;
+  width: 1123px;
+  height: 410px;
+  position: relative;
+  overflow: hidden;
+}
+
+.dunzo-layout .dunzo-track-image-16 {
+  aspect-ratio: 2.07553;
+  height: var(--portfolio-aspect-ratio-supported,567px);
+  flex: none;
+  position: absolute;
+  top: -82px;
+  left: -28px;
+  right: -26px;
+  overflow: visible;
+}
+
+.dunzo-layout .dunzo-layout-64,.dunzo-layout .dunzo-layout-66 {
+  flex-flow: column;
+  flex: none;
+  place-content: center;
+  align-items: center;
+  gap: 48px;
+  width: 100%;
+  height: min-content;
+  padding: 0;
+  display: flex;
+  position: relative;
+  overflow: hidden;
+}
+
+.dunzo-layout .dunzo-track-image-17 {
+  aspect-ratio: 2.07553;
+  height: var(--portfolio-aspect-ratio-supported,517px);
+  flex: none;
+  width: 100%;
+  position: relative;
+  overflow: visible;
+}
+
+.dunzo-layout .dunzo-image {
+  aspect-ratio: 2.07553;
+  height: var(--portfolio-aspect-ratio-supported,517px);
+  background-color: #fff;
+  flex: none;
+  width: 100%;
+  position: relative;
+  overflow: hidden;
+}
+
+.dunzo-layout .dunzo-track-image-18 {
+  flex: none;
+  width: 502px;
+  height: 502px;
+  position: absolute;
+  top: -1px;
+  left: 65px;
+}
+
+.dunzo-layout .dunzo-track-image-19 {
+  flex: none;
+  width: 480px;
+  height: 480px;
+  position: absolute;
+  top: -28px;
+  left: 523px;
+}
+
+.dunzo-layout .dunzo-track-image-04-2 {
+  flex: none;
+  width: 310px;
+  height: 310px;
+  position: absolute;
+  bottom: 21px;
+  left: calc(50% - 155px);
+}
+
+.dunzo-layout .dunzo-old-design-2 {
+  flex: none;
+  width: 100%;
+  height: 561px;
+  position: relative;
+  overflow: hidden;
+}
+
+.dunzo-layout .dunzo-track-image-21 {
+  aspect-ratio: 1.6;
+  width: var(--portfolio-aspect-ratio-supported,1035px);
+  flex: none;
+  position: absolute;
+  top: -40px;
+  bottom: -46px;
+  left: calc(50% - 517.5px);
+  overflow: visible;
+}
+
+.dunzo-layout .dunzo-human-vibe-2 {
+  flex-flow: column;
+  flex: none;
+  place-content: center;
+  align-items: center;
+  gap: 10px;
+  width: 100%;
+  height: min-content;
+  padding: 0;
+  display: flex;
+  position: relative;
+  overflow: hidden;
+}
+
+.dunzo-layout .dunzo-track-image-22 {
+  aspect-ratio: 1.86473;
+  height: var(--portfolio-aspect-ratio-supported,575px);
+  flex: none;
+  width: 100%;
+  position: relative;
+  overflow: visible;
+}
+
+.dunzo-layout .dunzo-layout-76 {
+  flex-flow: column;
+  flex: none;
+  place-content: center;
+  align-items: center;
+  gap: 10px;
+  width: min-content;
+  height: 321px;
+  padding: 0;
+  display: flex;
+  position: relative;
+  overflow: hidden;
+}
+
+.dunzo-layout .dunzo-track-image-23 {
+  aspect-ratio: 2.00693;
+  height: var(--portfolio-aspect-ratio-supported,534px);
+  flex: none;
+  width: 100%;
+  position: relative;
+  overflow: visible;
+}
+
+.dunzo-layout .dunzo-square-2 {
+  background-color: #f5f9fc;
+  flex: none;
+  width: 220px;
+  height: 158px;
+  position: absolute;
+  top: calc(53.3708% - 79px);
+  left: 294px;
+  overflow: hidden;
+}
+
+.dunzo-layout .dunzo-media-container-7 {
+  flex: none;
+  width: 220px;
+  height: 155px;
+  position: absolute;
+  top: calc(49.2509% - 77.5px);
+  left: 294px;
+}
+
+.dunzo-layout .dunzo-square-3 {
+  background-color: #f5f9fc;
+  flex: none;
+  width: 220px;
+  height: 158px;
+  position: absolute;
+  bottom: 116px;
+  left: 35px;
+  overflow: hidden;
+}
+
+.dunzo-layout .dunzo-media-container-8 {
+  flex: none;
+  width: 220px;
+  height: 155px;
+  position: absolute;
+  bottom: 127px;
+  left: 35px;
+}
+
+.dunzo-layout .dunzo-square-4 {
+  background-color: #f5f9fc;
+  flex: none;
+  width: 220px;
+  height: 158px;
+  position: absolute;
+  top: calc(47.5655% - 79px);
+  left: 552px;
+  overflow: hidden;
+}
+
+.dunzo-layout .dunzo-media-container-9 {
+  flex: none;
+  width: 220px;
+  height: 155px;
+  position: absolute;
+  top: calc(47.5655% - 77.5px);
+  left: 552px;
+}
+
+.dunzo-layout .dunzo-square-5 {
+  background-color: #f5f9fc;
+  flex: none;
+  width: 216px;
+  height: 129px;
+  position: absolute;
+  top: 154px;
+  left: 814px;
+  overflow: hidden;
+}
+
+.dunzo-layout .dunzo-media-container-10 {
+  flex: none;
+  width: 221px;
+  height: 156px;
+  position: absolute;
+  top: 128px;
+  left: 811px;
+}
+
+.dunzo-layout .dunzo-layout-81,.dunzo-layout .dunzo-layout-112 {
+  flex-flow: row;
+  flex: none;
+  place-content: center space-evenly;
+  align-items: center;
+  width: 966px;
+  height: 313px;
+  padding: 0;
+  display: flex;
+  position: relative;
+  overflow: hidden;
+}
+
+.dunzo-layout .dunzo-layout-82 {
+  --portfolio-paragraph-spacing: 0px;
+  white-space: pre-wrap;
+  word-break: break-word;
+  word-wrap: break-word;
+  flex: 1 0 0;
+  width: 1px;
+  height: auto;
+  position: relative;
+  overflow: hidden;
+}
+
+.dunzo-layout .dunzo-track-image-24 {
+  aspect-ratio: 2.07553;
+  height: var(--portfolio-aspect-ratio-supported,601px);
+  flex: none;
+  width: 1247px;
+  position: relative;
+  overflow: visible;
+}
+
+.dunzo-layout .dunzo-layout-84 {
+  background-color: #f1faf6;
+  flex: none;
+  width: 92px;
+  height: 92px;
+  position: absolute;
+  top: 139px;
+  left: 892px;
+  overflow: hidden;
+}
+
+.dunzo-layout .dunzo-layout-85 {
+  flex: none;
+  width: 136px;
+  height: 93px;
+  position: absolute;
+  top: 129px;
+  left: 862px;
+  overflow: hidden;
+}
+
+.dunzo-layout .dunzo-media-container-11 {
+  flex: none;
+  width: 122px;
+  height: 107px;
+  position: absolute;
+  bottom: -33px;
+  left: -11px;
+}
+
+.dunzo-layout .dunzo-layout-86,.dunzo-layout .dunzo-layout-94 {
+  flex-flow: column;
+  flex: none;
+  place-content: center;
+  align-items: center;
+  gap: 24px;
+  width: 1072px;
+  height: min-content;
+  padding: 0;
+  display: flex;
+  position: relative;
+  overflow: hidden;
+}
+
+.dunzo-layout .dunzo-layout-88 {
+  flex-flow: column;
+  flex: none;
+  place-content: center flex-end;
+  align-items: center;
+  gap: 16px;
+  width: 100%;
+  height: min-content;
+  padding: 0;
+  display: flex;
+  position: relative;
+  overflow: hidden;
+}
+
+.dunzo-layout .dunzo-layout-89,.dunzo-layout .dunzo-layout-97 {
+  flex-flow: column;
+  flex: none;
+  place-content: center flex-start;
+  align-items: center;
+  gap: 10px;
+  width: 100%;
+  height: min-content;
+  padding: 0;
+  display: flex;
+  position: relative;
+  overflow: hidden;
+}
+
+.dunzo-layout .dunzo-track-image-25,.dunzo-layout .dunzo-track-image-27 {
+  flex: none;
+  width: 100%;
+  height: 562px;
+  position: relative;
+  overflow: visible;
+}
+
+.dunzo-layout .dunzo-layout-91,.dunzo-layout .dunzo-layout-96,.dunzo-layout .dunzo-layout-99,.dunzo-layout .dunzo-layout-102 {
+  flex-flow: column;
+  flex: none;
+  place-content: center flex-end;
+  align-items: center;
+  gap: 0;
+  width: 100%;
+  height: min-content;
+  padding: 0;
+  display: flex;
+  position: relative;
+  overflow: hidden;
+}
+
+.dunzo-layout .dunzo-layout-92 {
+  flex-flow: column;
+  flex: none;
+  place-content: center flex-start;
+  align-items: center;
+  gap: 10px;
+  width: 100%;
+  height: 591px;
+  padding: 0;
+  display: flex;
+  position: relative;
+  overflow: hidden;
+}
+
+.dunzo-layout .dunzo-track-image-26 {
+  flex: none;
+  width: 100%;
+  height: 617px;
+  position: relative;
+  overflow: visible;
+}
+
+.dunzo-layout .dunzo-layout-100 {
+  flex: none;
+  width: 100%;
+  height: 448px;
+  position: relative;
+  overflow: hidden;
+}
+
+.dunzo-layout .dunzo-media-container-12 {
+  flex: none;
+  width: 523px;
+  height: 366px;
+  position: absolute;
+  top: calc(50.8929% - 183px);
+  left: 0;
+}
+
+.dunzo-layout .dunzo-media-container-13 {
+  flex: none;
+  width: 522px;
+  height: 366px;
+  position: absolute;
+  top: calc(49.7768% - 183px);
+  right: 0;
+}
+
+.dunzo-layout .dunzo-layout-103 {
+  flex: none;
+  width: 100%;
+  height: 440px;
+  position: relative;
+  overflow: hidden;
+}
+
+.dunzo-layout .dunzo-track-image-28 {
+  flex: none;
+  width: 504px;
+  height: 378px;
+  position: absolute;
+  bottom: 0;
+  left: calc(50% - 252px);
+}
+
+.dunzo-layout .dunzo-layout-105 {
+  flex-flow: column;
+  flex: none;
+  place-content: center;
+  align-items: center;
+  gap: 0;
+  width: 1072px;
+  height: min-content;
+  padding: 0;
+  display: flex;
+  position: relative;
+  overflow: hidden;
+}
+
+.dunzo-layout .dunzo-layout-107 {
+  flex: none;
+  width: 100%;
+  height: 524px;
+  position: relative;
+  overflow: hidden;
+}
+
+.dunzo-layout .dunzo-media-container-14 {
+  flex: none;
+  width: 731px;
+  height: 512px;
+  position: absolute;
+  top: -29px;
+  left: calc(50.4664% - 365.5px);
+}
+
+.dunzo-layout .dunzo-layout-108 {
+  flex-flow: column;
+  flex: none;
+  place-content: center;
+  align-items: center;
+  gap: 48px;
+  width: 1512px;
+  height: min-content;
+  padding: 0;
+  display: flex;
+  position: relative;
+  overflow: hidden;
+}
+
+.dunzo-layout .dunzo-track-image-29 {
+  aspect-ratio: 1.6;
+  height: var(--portfolio-aspect-ratio-supported,757px);
+  flex: none;
+  width: 1210px;
+  position: relative;
+  overflow: visible;
+}
+
+.dunzo-layout .dunzo-layout-113 {
+  --portfolio-paragraph-spacing: 0px;
+  white-space: pre-wrap;
+  word-break: break-word;
+  word-wrap: break-word;
+  flex: none;
+  width: 696px;
+  height: auto;
+  position: relative;
+  overflow: hidden;
+}
+
+.dunzo-layout .dunzo-layout-115 {
+  flex: none;
+  width: 1512px;
+  height: 828px;
+  position: relative;
+  overflow: hidden;
+}
+
+.dunzo-layout .dunzo-track-header-image-30 {
+  aspect-ratio: 2.1;
+  height: var(--portfolio-aspect-ratio-supported,778px);
+  flex: none;
+  position: absolute;
+  top: calc(50% - 389px);
+  left: -62px;
+  right: -59px;
+  overflow: hidden;
+}
+
+.dunzo-layout .dunzo-layout-116 {
+  flex-flow: column;
+  flex: none;
+  place-content: center;
+  align-items: center;
+  gap: 80px;
+  width: 1072px;
+  height: min-content;
+  padding: 120px 0 0;
+  display: flex;
+  position: relative;
+  overflow: hidden;
+}
+
+.dunzo-layout .dunzo-track-image-31,.dunzo-layout .dunzo-track-image-32 {
+  aspect-ratio: 1.6;
+  height: var(--portfolio-aspect-ratio-supported,688px);
+  flex: none;
+  width: 1101px;
+  position: relative;
+  overflow: visible;
+}
+
+.dunzo-layout .dunzo-why-is-it-a-problem-2,.dunzo-layout .dunzo-why-is-it-a-problem-3 {
+  flex-flow: column;
+  flex: none;
+  place-content: center flex-start;
+  align-items: center;
+  gap: 24px;
+  width: 1072px;
+  height: min-content;
+  padding: 0;
+  display: flex;
+  position: relative;
+  overflow: visible;
+}
+
+.dunzo-layout .dunzo-layout-123,.dunzo-layout .dunzo-layout-124 {
+  flex: none;
+  width: 1069px;
+  height: 750px;
+  position: relative;
+  overflow: hidden;
+}
+
+.dunzo-layout .dunzo-track-image-33 {
+  aspect-ratio: 1.35049;
+  height: var(--portfolio-aspect-ratio-supported,837px);
+  flex: none;
+  position: absolute;
+  top: -64px;
+  left: -1px;
+  right: -60px;
+  overflow: visible;
+}
+
+.dunzo-layout .dunzo-track-image-34 {
+  aspect-ratio: 1.35049;
+  height: var(--portfolio-aspect-ratio-supported,810px);
+  flex: none;
+  position: absolute;
+  top: -55px;
+  left: -24px;
+  right: 0;
+  overflow: visible;
+}
+
+.dunzo-layout .dunzo-layout-126 {
+  flex: none;
+  width: 1069px;
+  height: 629px;
+  position: relative;
+  overflow: hidden;
+}
+
+.dunzo-layout .dunzo-track-image-35 {
+  aspect-ratio: 1.35049;
+  width: var(--portfolio-aspect-ratio-supported,996px);
+  flex: none;
+  position: absolute;
+  top: -34px;
+  bottom: -74px;
+  left: calc(51.8241% - 498px);
+  overflow: visible;
+}
+
+.dunzo-layout .dunzo-layout-127 {
+  flex: none;
+  width: 1069px;
+  height: 556px;
+  position: relative;
+  overflow: hidden;
+}
+
+.dunzo-layout .dunzo-track-image-36 {
+  aspect-ratio: 1.35049;
+  width: var(--portfolio-aspect-ratio-supported,996px);
+  flex: none;
+  position: absolute;
+  top: -107px;
+  bottom: -74px;
+  left: calc(51.8241% - 497.5px);
+  overflow: visible;
+}
+
+@supports (background:-webkit-named-image(i)) and (not (scale:1)) {
+  .dunzo-layout .dunzo-page,.dunzo-layout .framer-wpg3k1,.dunzo-layout .dunzo-layout-5,.dunzo-layout .dunzo-layout-6,.dunzo-layout .dunzo-body-2,.dunzo-layout .dunzo-heading,.dunzo-layout .dunzo-top-content,.dunzo-layout .dunzo-team-and-role,.dunzo-layout .dunzo-layout-9,.dunzo-layout .dunzo-layout-11,.dunzo-layout .dunzo-sneak-peek,.dunzo-layout .dunzo-problem,.dunzo-layout .dunzo-layout-14,.dunzo-layout .dunzo-layout-16,.dunzo-layout .dunzo-why-is-it-a-problem,.dunzo-layout .dunzo-layout-17,.dunzo-layout .dunzo-customer-thoughts,.dunzo-layout .dunzo-layout-22,.dunzo-layout .dunzo-layout-24,.dunzo-layout .dunzo-layout-25,.dunzo-layout .dunzo-layout-26,.dunzo-layout .dunzo-layout-27,.dunzo-layout .dunzo-layout-30,.dunzo-layout .dunzo-layout-33,.dunzo-layout .dunzo-layout-34,.dunzo-layout .dunzo-layout-37,.dunzo-layout .dunzo-layout-38,.dunzo-layout .dunzo-layout-39,.dunzo-layout .dunzo-layout-40,.dunzo-layout .dunzo-layout-41,.dunzo-layout .dunzo-layout-44,.dunzo-layout .dunzo-layout-47,.dunzo-layout .dunzo-layout-49,.dunzo-layout .dunzo-layout-51,.dunzo-layout .dunzo-layout-53,.dunzo-layout .dunzo-layout-57,.dunzo-layout .dunzo-layout-61,.dunzo-layout .dunzo-layout-64,.dunzo-layout .dunzo-layout-66,.dunzo-layout .dunzo-layout-68,.dunzo-layout .dunzo-layout-69,.dunzo-layout .dunzo-layout-70,.dunzo-layout .dunzo-layout-71,.dunzo-layout .dunzo-layout-74,.dunzo-layout .dunzo-human-vibe-2,.dunzo-layout .dunzo-layout-76,.dunzo-layout .dunzo-layout-79,.dunzo-layout .dunzo-layout-86,.dunzo-layout .dunzo-layout-88,.dunzo-layout .dunzo-layout-89,.dunzo-layout .dunzo-layout-91,.dunzo-layout .dunzo-layout-92,.dunzo-layout .dunzo-layout-94,.dunzo-layout .dunzo-layout-96,.dunzo-layout .dunzo-layout-97,.dunzo-layout .dunzo-layout-99,.dunzo-layout .dunzo-layout-102,.dunzo-layout .dunzo-layout-105,.dunzo-layout .dunzo-layout-108,.dunzo-layout .dunzo-layout-109,.dunzo-layout .dunzo-layout-116,.dunzo-layout .dunzo-layout-117,.dunzo-layout .dunzo-layout-118,.dunzo-layout .dunzo-why-is-it-a-problem-2,.dunzo-layout .dunzo-layout-121,.dunzo-layout .dunzo-why-is-it-a-problem-3,.dunzo-layout .dunzo-layout-125 {
+    gap: 0;
+  }
+
+  .dunzo-layout .dunzo-page>*,.dunzo-layout .dunzo-layout-57>*,.dunzo-layout .dunzo-layout-61>*,.dunzo-layout .dunzo-layout-91>*,.dunzo-layout .dunzo-layout-96>*,.dunzo-layout .dunzo-layout-99>*,.dunzo-layout .dunzo-layout-102>*,.dunzo-layout .dunzo-layout-105>* {
+    margin: 0;
+    margin-top: 0;
+    margin-bottom: 0;
+  }
+
+  .dunzo-layout .dunzo-page>:first-child,.dunzo-layout .dunzo-body-2>:first-child,.dunzo-layout .dunzo-heading>:first-child,.dunzo-layout .dunzo-top-content>:first-child,.dunzo-layout .dunzo-layout-9>:first-child,.dunzo-layout .dunzo-layout-11>:first-child,.dunzo-layout .dunzo-sneak-peek>:first-child,.dunzo-layout .dunzo-problem>:first-child,.dunzo-layout .dunzo-layout-14>:first-child,.dunzo-layout .dunzo-layout-16>:first-child,.dunzo-layout .dunzo-why-is-it-a-problem>:first-child,.dunzo-layout .dunzo-layout-17>:first-child,.dunzo-layout .dunzo-customer-thoughts>:first-child,.dunzo-layout .dunzo-layout-22>:first-child,.dunzo-layout .dunzo-layout-24>:first-child,.dunzo-layout .dunzo-layout-25>:first-child,.dunzo-layout .dunzo-layout-26>:first-child,.dunzo-layout .dunzo-layout-27>:first-child,.dunzo-layout .dunzo-layout-30>:first-child,.dunzo-layout .dunzo-layout-33>:first-child,.dunzo-layout .dunzo-layout-34>:first-child,.dunzo-layout .dunzo-layout-37>:first-child,.dunzo-layout .dunzo-layout-38>:first-child,.dunzo-layout .dunzo-layout-39>:first-child,.dunzo-layout .dunzo-layout-40>:first-child,.dunzo-layout .dunzo-layout-41>:first-child,.dunzo-layout .dunzo-layout-44>:first-child,.dunzo-layout .dunzo-layout-47>:first-child,.dunzo-layout .dunzo-layout-49>:first-child,.dunzo-layout .dunzo-layout-51>:first-child,.dunzo-layout .dunzo-layout-53>:first-child,.dunzo-layout .dunzo-layout-57>:first-child,.dunzo-layout .dunzo-layout-61>:first-child,.dunzo-layout .dunzo-layout-64>:first-child,.dunzo-layout .dunzo-layout-66>:first-child,.dunzo-layout .dunzo-layout-68>:first-child,.dunzo-layout .dunzo-layout-69>:first-child,.dunzo-layout .dunzo-layout-70>:first-child,.dunzo-layout .dunzo-layout-71>:first-child,.dunzo-layout .dunzo-layout-74>:first-child,.dunzo-layout .dunzo-human-vibe-2>:first-child,.dunzo-layout .dunzo-layout-76>:first-child,.dunzo-layout .dunzo-layout-79>:first-child,.dunzo-layout .dunzo-layout-86>:first-child,.dunzo-layout .dunzo-layout-88>:first-child,.dunzo-layout .dunzo-layout-89>:first-child,.dunzo-layout .dunzo-layout-91>:first-child,.dunzo-layout .dunzo-layout-92>:first-child,.dunzo-layout .dunzo-layout-94>:first-child,.dunzo-layout .dunzo-layout-96>:first-child,.dunzo-layout .dunzo-layout-97>:first-child,.dunzo-layout .dunzo-layout-99>:first-child,.dunzo-layout .dunzo-layout-102>:first-child,.dunzo-layout .dunzo-layout-105>:first-child,.dunzo-layout .dunzo-layout-108>:first-child,.dunzo-layout .dunzo-layout-109>:first-child,.dunzo-layout .dunzo-layout-116>:first-child,.dunzo-layout .dunzo-layout-117>:first-child,.dunzo-layout .dunzo-layout-118>:first-child,.dunzo-layout .dunzo-why-is-it-a-problem-2>:first-child,.dunzo-layout .dunzo-layout-121>:first-child,.dunzo-layout .dunzo-why-is-it-a-problem-3>:first-child,.dunzo-layout .dunzo-layout-125>:first-child {
+    margin-top: 0;
+  }
+
+  .dunzo-layout .dunzo-page>:last-child,.dunzo-layout .dunzo-body-2>:last-child,.dunzo-layout .dunzo-heading>:last-child,.dunzo-layout .dunzo-top-content>:last-child,.dunzo-layout .dunzo-layout-9>:last-child,.dunzo-layout .dunzo-layout-11>:last-child,.dunzo-layout .dunzo-sneak-peek>:last-child,.dunzo-layout .dunzo-problem>:last-child,.dunzo-layout .dunzo-layout-14>:last-child,.dunzo-layout .dunzo-layout-16>:last-child,.dunzo-layout .dunzo-why-is-it-a-problem>:last-child,.dunzo-layout .dunzo-layout-17>:last-child,.dunzo-layout .dunzo-customer-thoughts>:last-child,.dunzo-layout .dunzo-layout-22>:last-child,.dunzo-layout .dunzo-layout-24>:last-child,.dunzo-layout .dunzo-layout-25>:last-child,.dunzo-layout .dunzo-layout-26>:last-child,.dunzo-layout .dunzo-layout-27>:last-child,.dunzo-layout .dunzo-layout-30>:last-child,.dunzo-layout .dunzo-layout-33>:last-child,.dunzo-layout .dunzo-layout-34>:last-child,.dunzo-layout .dunzo-layout-37>:last-child,.dunzo-layout .dunzo-layout-38>:last-child,.dunzo-layout .dunzo-layout-39>:last-child,.dunzo-layout .dunzo-layout-40>:last-child,.dunzo-layout .dunzo-layout-41>:last-child,.dunzo-layout .dunzo-layout-44>:last-child,.dunzo-layout .dunzo-layout-47>:last-child,.dunzo-layout .dunzo-layout-49>:last-child,.dunzo-layout .dunzo-layout-51>:last-child,.dunzo-layout .dunzo-layout-53>:last-child,.dunzo-layout .dunzo-layout-57>:last-child,.dunzo-layout .dunzo-layout-61>:last-child,.dunzo-layout .dunzo-layout-64>:last-child,.dunzo-layout .dunzo-layout-66>:last-child,.dunzo-layout .dunzo-layout-68>:last-child,.dunzo-layout .dunzo-layout-69>:last-child,.dunzo-layout .dunzo-layout-70>:last-child,.dunzo-layout .dunzo-layout-71>:last-child,.dunzo-layout .dunzo-layout-74>:last-child,.dunzo-layout .dunzo-human-vibe-2>:last-child,.dunzo-layout .dunzo-layout-76>:last-child,.dunzo-layout .dunzo-layout-79>:last-child,.dunzo-layout .dunzo-layout-86>:last-child,.dunzo-layout .dunzo-layout-88>:last-child,.dunzo-layout .dunzo-layout-89>:last-child,.dunzo-layout .dunzo-layout-91>:last-child,.dunzo-layout .dunzo-layout-92>:last-child,.dunzo-layout .dunzo-layout-94>:last-child,.dunzo-layout .dunzo-layout-96>:last-child,.dunzo-layout .dunzo-layout-97>:last-child,.dunzo-layout .dunzo-layout-99>:last-child,.dunzo-layout .dunzo-layout-102>:last-child,.dunzo-layout .dunzo-layout-105>:last-child,.dunzo-layout .dunzo-layout-108>:last-child,.dunzo-layout .dunzo-layout-109>:last-child,.dunzo-layout .dunzo-layout-116>:last-child,.dunzo-layout .dunzo-layout-117>:last-child,.dunzo-layout .dunzo-layout-118>:last-child,.dunzo-layout .dunzo-why-is-it-a-problem-2>:last-child,.dunzo-layout .dunzo-layout-121>:last-child,.dunzo-layout .dunzo-why-is-it-a-problem-3>:last-child,.dunzo-layout .dunzo-layout-125>:last-child {
+    margin-bottom: 0;
+  }
+
+  .dunzo-layout .framer-wpg3k1>*,.dunzo-layout .dunzo-layout-5>* {
+    margin: 0 5px;
+  }
+
+  .dunzo-layout .framer-wpg3k1>:first-child,.dunzo-layout .dunzo-layout-5>:first-child,.dunzo-layout .dunzo-layout-6>:first-child,.dunzo-layout .dunzo-team-and-role>:first-child {
+    margin-left: 0;
+  }
+
+  .dunzo-layout .framer-wpg3k1>:last-child,.dunzo-layout .dunzo-layout-5>:last-child,.dunzo-layout .dunzo-layout-6>:last-child,.dunzo-layout .dunzo-team-and-role>:last-child {
+    margin-right: 0;
+  }
+
+  .dunzo-layout .dunzo-layout-6>* {
+    margin: 0 10px;
+  }
+
+  .dunzo-layout .dunzo-body-2>* {
+    margin: 75px 0;
+  }
+
+  .dunzo-layout .dunzo-heading>*,.dunzo-layout .dunzo-top-content>* {
+    margin: 18px 0;
+  }
+
+  .dunzo-layout .dunzo-team-and-role>* {
+    margin: 0 24px;
+  }
+
+  .dunzo-layout .dunzo-layout-9>*,.dunzo-layout .dunzo-layout-11>*,.dunzo-layout .dunzo-layout-41>*,.dunzo-layout .dunzo-layout-71>*,.dunzo-layout .dunzo-layout-109>*,.dunzo-layout .dunzo-layout-118>* {
+    margin: 4px 0;
+  }
+
+  .dunzo-layout .dunzo-sneak-peek>* {
+    margin: 22px 0;
+  }
+
+  .dunzo-layout .dunzo-problem>*,.dunzo-layout .dunzo-why-is-it-a-problem>*,.dunzo-layout .dunzo-layout-24>*,.dunzo-layout .dunzo-layout-26>*,.dunzo-layout .dunzo-layout-38>*,.dunzo-layout .dunzo-layout-39>*,.dunzo-layout .dunzo-layout-68>*,.dunzo-layout .dunzo-layout-69>* {
+    margin: 44px 0;
+  }
+
+  .dunzo-layout .dunzo-layout-14>*,.dunzo-layout .dunzo-layout-17>*,.dunzo-layout .dunzo-layout-25>*,.dunzo-layout .dunzo-layout-121>*,.dunzo-layout .dunzo-layout-125>* {
+    margin: 10px 0;
+  }
+
+  .dunzo-layout .dunzo-layout-16>*,.dunzo-layout .dunzo-layout-49>*,.dunzo-layout .dunzo-human-vibe-2>*,.dunzo-layout .dunzo-layout-76>*,.dunzo-layout .dunzo-layout-89>*,.dunzo-layout .dunzo-layout-92>*,.dunzo-layout .dunzo-layout-97>* {
+    margin: 5px 0;
+  }
+
+  .dunzo-layout .dunzo-customer-thoughts>*,.dunzo-layout .dunzo-layout-22>*,.dunzo-layout .dunzo-layout-27>*,.dunzo-layout .dunzo-layout-30>*,.dunzo-layout .dunzo-layout-33>*,.dunzo-layout .dunzo-layout-40>*,.dunzo-layout .dunzo-layout-44>*,.dunzo-layout .dunzo-layout-53>*,.dunzo-layout .dunzo-layout-64>*,.dunzo-layout .dunzo-layout-66>*,.dunzo-layout .dunzo-layout-70>*,.dunzo-layout .dunzo-layout-74>*,.dunzo-layout .dunzo-layout-108>*,.dunzo-layout .dunzo-layout-117>* {
+    margin: 24px 0;
+  }
+
+  .dunzo-layout .dunzo-layout-34>*,.dunzo-layout .dunzo-layout-47>* {
+    margin: 6px 0;
+  }
+
+  .dunzo-layout .dunzo-layout-37>*,.dunzo-layout .dunzo-layout-51>*,.dunzo-layout .dunzo-layout-79>* {
+    margin: 16px 0;
+  }
+
+  .dunzo-layout .dunzo-layout-86>*,.dunzo-layout .dunzo-layout-94>*,.dunzo-layout .dunzo-why-is-it-a-problem-2>*,.dunzo-layout .dunzo-why-is-it-a-problem-3>* {
+    margin: 12px 0;
+  }
+
+  .dunzo-layout .dunzo-layout-88>* {
+    margin: 8px 0;
+  }
+
+  .dunzo-layout .dunzo-layout-116>* {
+    margin: 40px 0;
+  }
+}
+
+.dunzo-layout-2 .dunzo-text-style:not(.rich-text-wrapper),.dunzo-layout-2 .dunzo-text-style.rich-text-wrapper p,.dunzo-layout-2 .dunzo-text-style.rich-text-wrapper [data-preset-tag=p] {
+  --portfolio-font-family: "Gilroy Medium", serif;
+  --portfolio-font-style: normal;
+  --portfolio-font-weight: 400;
+  --portfolio-text-color: #171e30;
+  --portfolio-font-size: 22px;
+  --portfolio-letter-spacing: 0px;
+  --portfolio-text-transform: none;
+  --portfolio-text-decoration: none;
+  --portfolio-line-height: 145%;
+  --portfolio-text-alignment: start;
+  --portfolio-paragraph-spacing: 0px;
+}
+
+@media (max-width:1199px) and (min-width:810px) {
+  .dunzo-layout-2 .dunzo-text-style:not(.rich-text-wrapper),.dunzo-layout-2 .dunzo-text-style.rich-text-wrapper p,.dunzo-layout-2 .dunzo-text-style.rich-text-wrapper [data-preset-tag=p] {
+    --portfolio-font-family: "Gilroy Medium", serif;
+    --portfolio-font-style: normal;
+    --portfolio-font-weight: 400;
+    --portfolio-text-color: #171e30;
+    --portfolio-font-size: 14px;
+    --portfolio-letter-spacing: 0px;
+    --portfolio-text-transform: none;
+    --portfolio-text-decoration: none;
+    --portfolio-line-height: 145%;
+    --portfolio-text-alignment: start;
+    --portfolio-paragraph-spacing: 0px;
+  }
+}
+
+@media (max-width:809px) and (min-width:0) {
+  .dunzo-layout-2 .dunzo-text-style:not(.rich-text-wrapper),.dunzo-layout-2 .dunzo-text-style.rich-text-wrapper p,.dunzo-layout-2 .dunzo-text-style.rich-text-wrapper [data-preset-tag=p] {
+    --portfolio-font-family: "Gilroy Medium", serif;
+    --portfolio-font-style: normal;
+    --portfolio-font-weight: 400;
+    --portfolio-text-color: #171e30;
+    --portfolio-font-size: 12px;
+    --portfolio-letter-spacing: 0px;
+    --portfolio-text-transform: none;
+    --portfolio-text-decoration: none;
+    --portfolio-line-height: 145%;
+    --portfolio-text-alignment: start;
+    --portfolio-paragraph-spacing: 0px;
+  }
+}
+
+.dunzo-layout-3 .dunzo-text-style-2:not(.rich-text-wrapper),.dunzo-layout-3 .dunzo-text-style-2.rich-text-wrapper p,.dunzo-layout-3 .dunzo-text-style-2.rich-text-wrapper [data-preset-tag=p] {
+  --portfolio-font-family: "Gilroy Bold", serif;
+  --portfolio-font-style: normal;
+  --portfolio-font-weight: 400;
+  --portfolio-text-color: #171e30;
+  --portfolio-font-size: 48px;
+  --portfolio-letter-spacing: 0px;
+  --portfolio-text-transform: none;
+  --portfolio-text-decoration: none;
+  --portfolio-line-height: 130%;
+  --portfolio-text-alignment: start;
+  --portfolio-paragraph-spacing: 0px;
+}
+
+@media (max-width:1199px) and (min-width:810px) {
+  .dunzo-layout-3 .dunzo-text-style-2:not(.rich-text-wrapper),.dunzo-layout-3 .dunzo-text-style-2.rich-text-wrapper p,.dunzo-layout-3 .dunzo-text-style-2.rich-text-wrapper [data-preset-tag=p] {
+    --portfolio-font-family: "Gilroy Bold", serif;
+    --portfolio-font-style: normal;
+    --portfolio-font-weight: 400;
+    --portfolio-text-color: #171e30;
+    --portfolio-font-size: 14px;
+    --portfolio-letter-spacing: 0px;
+    --portfolio-text-transform: none;
+    --portfolio-text-decoration: none;
+    --portfolio-line-height: 130%;
+    --portfolio-text-alignment: start;
+    --portfolio-paragraph-spacing: 0px;
+  }
+}
+
+@media (max-width:809px) and (min-width:0) {
+  .dunzo-layout-3 .dunzo-text-style-2:not(.rich-text-wrapper),.dunzo-layout-3 .dunzo-text-style-2.rich-text-wrapper p,.dunzo-layout-3 .dunzo-text-style-2.rich-text-wrapper [data-preset-tag=p] {
+    --portfolio-font-family: "Gilroy Bold", serif;
+    --portfolio-font-style: normal;
+    --portfolio-font-weight: 400;
+    --portfolio-text-color: #171e30;
+    --portfolio-font-size: 12px;
+    --portfolio-letter-spacing: 0px;
+    --portfolio-text-transform: none;
+    --portfolio-text-decoration: none;
+    --portfolio-line-height: 130%;
+    --portfolio-text-alignment: start;
+    --portfolio-paragraph-spacing: 0px;
+  }
+}

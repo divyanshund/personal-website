@@ -1,0 +1,695 @@
+.bantr-layout [data-border=true]:after {
+  content: "";
+  border-width: var(--border-top-width,0) var(--border-right-width,0) var(--border-bottom-width,0) var(--border-left-width,0);
+  border-color: var(--border-color,none);
+  border-style: var(--border-style,none);
+  box-sizing: border-box;
+  border-radius: inherit;
+  pointer-events: none;
+  width: 100%;
+  height: 100%;
+  position: absolute;
+  top: 0;
+  left: 0;
+}
+
+@supports (aspect-ratio:1) {
+  body {
+    --portfolio-aspect-ratio-supported: auto;
+  }
+}
+
+.bantr-body {
+  background: #f9f9ff;
+}
+
+.bantr-layout .bantr-layout-16 {
+  display: block;
+}
+
+.bantr-layout .bantr-page {
+  background-color: #f9f9ff;
+  width: 1512px;
+  height: 1974px;
+  position: relative;
+  overflow: hidden;
+}
+
+.bantr-layout .bantr-background {
+  flex-flow: column;
+  flex: none;
+  place-content: center flex-start;
+  align-items: center;
+  gap: 120px;
+  height: min-content;
+  padding: 0;
+  display: flex;
+  position: absolute;
+  top: 140px;
+  left: 0;
+  right: 0;
+  overflow: hidden;
+}
+
+.bantr-layout .bantr-gradient-blue {
+  aspect-ratio: 1.09661;
+  height: var(--portfolio-aspect-ratio-supported,1633px);
+  opacity: .12;
+  flex: none;
+  width: 1790px;
+  position: relative;
+  overflow: visible;
+}
+
+.bantr-layout .bantr-gradient-rose {
+  opacity: .3;
+  flex: none;
+  width: 1512px;
+  height: 1400px;
+  position: relative;
+}
+
+.bantr-layout .bantr-gradient-violet,.bantr-layout .bantr-gradient-gold {
+  aspect-ratio: 1.00484;
+  height: var(--portfolio-aspect-ratio-supported,1505px);
+  opacity: .17;
+  flex: none;
+  width: 1512px;
+  position: relative;
+  overflow: visible;
+}
+
+.bantr-layout .bantr-body-2 {
+  flex-flow: column;
+  flex: none;
+  place-content: center flex-start;
+  align-items: center;
+  gap: 160px;
+  height: min-content;
+  padding: 100px 0 0;
+  display: flex;
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  overflow: visible;
+}
+
+.bantr-layout .bantr-heading {
+  flex-flow: column;
+  flex: none;
+  place-content: center;
+  align-items: center;
+  gap: 36px;
+  width: 1072px;
+  height: min-content;
+  padding: 0;
+  display: flex;
+  position: relative;
+  overflow: visible;
+}
+
+.bantr-layout .bantr-top-content {
+  flex-flow: column;
+  flex: none;
+  place-content: center flex-start;
+  align-items: center;
+  gap: 50px;
+  width: min-content;
+  height: min-content;
+  padding: 0;
+  display: flex;
+  position: relative;
+  overflow: visible;
+}
+
+.bantr-layout .framer-1bmxtun {
+  flex-flow: row;
+  flex: none;
+  place-content: center;
+  align-items: center;
+  gap: 0;
+  width: min-content;
+  height: 159px;
+  padding: 0;
+  display: flex;
+  position: relative;
+  overflow: hidden;
+}
+
+.bantr-layout .bantr-layout-2 {
+  border-radius: 40px;
+  flex: none;
+  width: 543px;
+  height: 160px;
+  position: relative;
+  overflow: hidden;
+}
+
+.bantr-layout .bantr-layout-3 {
+  flex-flow: row;
+  flex: none;
+  place-content: flex-start;
+  align-items: flex-start;
+  gap: 40px;
+  width: min-content;
+  height: min-content;
+  padding: 0;
+  display: flex;
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  overflow: visible;
+  transform: translate(-50%,-50%);
+}
+
+.bantr-layout .bantr-layout-4 {
+  flex: none;
+  width: 100px;
+  height: 100px;
+  position: relative;
+  overflow: visible;
+}
+
+.bantr-layout .bantr-image-05 {
+  flex: none;
+  position: absolute;
+  inset: -37px -46px -55px;
+}
+
+.bantr-layout .bantr-layout-5 {
+  flex-flow: row;
+  flex: none;
+  place-content: center flex-start;
+  align-items: center;
+  gap: 16px;
+  width: min-content;
+  height: min-content;
+  padding: 0;
+  display: flex;
+  position: relative;
+  overflow: visible;
+}
+
+.bantr-layout .framer-gckvlo {
+  flex-flow: column;
+  flex: none;
+  place-content: center;
+  align-items: center;
+  gap: 8px;
+  width: min-content;
+  height: min-content;
+  padding: 0;
+  display: flex;
+  position: relative;
+  overflow: visible;
+}
+
+.bantr-layout .bantr-aptv {
+  background: linear-gradient(#252525 0%,#141414 100%);
+  border-radius: 23px;
+  flex: none;
+  width: 100px;
+  height: 100px;
+  position: relative;
+  overflow: hidden;
+  box-shadow: 0 8px 40px #ffffff26;
+}
+
+.bantr-layout .bantr-atv-glowlogo-dark-digital-2 {
+  flex: none;
+  height: 107px;
+  position: absolute;
+  top: -9px;
+  left: -42px;
+  right: -21px;
+  overflow: hidden;
+}
+
+.bantr-layout .bantr-atv-x2b-glowlogo-dark-digital-xa0-image-06 {
+  flex: none;
+  width: 183px;
+  height: 120px;
+  position: absolute;
+  bottom: -14px;
+  right: -23px;
+  overflow: hidden;
+}
+
+.bantr-layout .bantr-layout-6 {
+  flex-flow: column;
+  flex: none;
+  place-content: center;
+  align-items: center;
+  gap: 12px;
+  width: 720px;
+  height: 210px;
+  padding: 0;
+  display: flex;
+  position: relative;
+  overflow: hidden;
+}
+
+.bantr-layout .bantr-layout-7,.bantr-layout .bantr-layout-9,.bantr-layout .bantr-layout-11,.bantr-layout .bantr-top-subtext-3 {
+  --portfolio-paragraph-spacing: 0px;
+  white-space: pre-wrap;
+  word-break: break-word;
+  word-wrap: break-word;
+  flex: none;
+  width: 100%;
+  height: auto;
+  position: relative;
+  overflow: hidden;
+}
+
+.bantr-layout .bantr-top-subtext {
+  --portfolio-paragraph-spacing: 0px;
+  white-space: pre-wrap;
+  word-break: break-word;
+  word-wrap: break-word;
+  flex: none;
+  width: 662px;
+  height: auto;
+  position: relative;
+  overflow: hidden;
+}
+
+.bantr-layout .bantr-team-and-role {
+  flex-flow: row;
+  flex: none;
+  place-content: flex-start;
+  align-items: flex-start;
+  gap: 148px;
+  width: min-content;
+  height: min-content;
+  padding: 0;
+  display: flex;
+  position: relative;
+  overflow: visible;
+}
+
+.bantr-layout .bantr-layout-8,.bantr-layout .bantr-layout-10 {
+  flex-flow: column;
+  flex: none;
+  place-content: flex-start;
+  align-items: flex-start;
+  gap: 8px;
+  width: 372px;
+  height: min-content;
+  padding: 0;
+  display: flex;
+  position: relative;
+  overflow: visible;
+}
+
+.bantr-layout .bantr-my-role,.bantr-layout .bantr-team,.bantr-layout .bantr-timeline {
+  --portfolio-font-family: "Herokid Regular Expanded", serif;
+  --portfolio-font-size: 16px;
+  --portfolio-font-style: normal;
+  --portfolio-font-weight: 400;
+  --portfolio-letter-spacing: 0px;
+  --portfolio-line-height: 130%;
+  --portfolio-text-alignment: center;
+  --portfolio-text-color: #7e7e7e;
+  --portfolio-text-decoration: none;
+  --portfolio-text-transform: none;
+  white-space: pre;
+  flex: none;
+  width: auto;
+  height: auto;
+  position: relative;
+  overflow: visible;
+}
+
+.bantr-layout .bantr-layout-12 {
+  flex-flow: column;
+  flex: none;
+  place-content: flex-start;
+  align-items: flex-start;
+  gap: 8px;
+  width: 138px;
+  height: 113px;
+  padding: 0;
+  display: flex;
+  position: relative;
+  overflow: visible;
+}
+
+.bantr-layout .bantr-don-t-remember {
+  --portfolio-paragraph-spacing: 0px;
+  white-space: pre-wrap;
+  word-break: break-word;
+  word-wrap: break-word;
+  flex: none;
+  width: 100%;
+  height: 84px;
+  position: relative;
+  overflow: hidden;
+}
+
+.bantr-layout .bantr-layout-13 {
+  flex-flow: column;
+  flex: none;
+  place-content: flex-start;
+  align-items: flex-start;
+  gap: 120px;
+  width: 1202px;
+  height: min-content;
+  padding: 0;
+  display: flex;
+  position: relative;
+  overflow: hidden;
+}
+
+.bantr-layout .bantr-layout-14 {
+  flex-flow: column;
+  flex: none;
+  place-content: flex-start center;
+  align-items: flex-start;
+  gap: 52px;
+  width: 100%;
+  height: min-content;
+  padding: 0;
+  display: flex;
+  position: relative;
+  overflow: hidden;
+}
+
+.bantr-layout .bantr-layout-15 {
+  flex-flow: column;
+  flex: none;
+  place-content: flex-start;
+  align-items: flex-start;
+  gap: 11px;
+  width: 100%;
+  height: min-content;
+  padding: 0;
+  display: flex;
+  position: relative;
+  overflow: hidden;
+}
+
+.bantr-layout .bantr-top-subtext-2 {
+  --portfolio-paragraph-spacing: 0px;
+  white-space: pre-wrap;
+  word-break: break-word;
+  word-wrap: break-word;
+  flex: none;
+  width: 746px;
+  height: auto;
+  position: relative;
+  overflow: hidden;
+}
+
+.bantr-layout .bantr-sneak-peek-link {
+  flex-flow: column;
+  flex: none;
+  place-content: flex-start;
+  align-items: flex-start;
+  gap: 28px;
+  width: 100%;
+  height: min-content;
+  padding: 0;
+  text-decoration: none;
+  display: flex;
+  position: relative;
+  overflow: visible;
+}
+
+.bantr-layout .bantr-frame-3198-07 {
+  --border-bottom-width: 2px;
+  --border-color: #1d4d95;
+  --border-left-width: 2px;
+  --border-right-width: 2px;
+  --border-style: solid;
+  --border-top-width: 2px;
+  opacity: .95;
+  border-radius: 32px;
+  flex: none;
+  width: 100%;
+  height: 640px;
+  position: relative;
+  overflow: hidden;
+}
+
+.bantr-layout .bantr-image-08 {
+  aspect-ratio: 1.77778;
+  height: var(--portfolio-aspect-ratio-supported,676px);
+  flex: none;
+  position: absolute;
+  bottom: -37px;
+  left: 0;
+  right: 0;
+  overflow: visible;
+}
+
+.bantr-layout .bantr-layout-17 {
+  flex: none;
+  width: 184px;
+  height: 70px;
+  position: absolute;
+  top: 28px;
+  left: 52px;
+  overflow: hidden;
+}
+
+.bantr-layout .bantr-image-09 {
+  aspect-ratio: 3.11017;
+  height: var(--portfolio-aspect-ratio-supported,59px);
+  flex: none;
+  width: 183px;
+  position: absolute;
+  top: 0;
+  right: 0;
+  overflow: visible;
+}
+
+.bantr-layout .bantr-layout-18 {
+  background-color: #fff;
+  border-radius: 100px;
+  flex-flow: row;
+  flex: none;
+  place-content: center;
+  align-items: center;
+  gap: 10px;
+  width: 62px;
+  height: 62px;
+  padding: 13px;
+  display: flex;
+  position: absolute;
+  top: 43px;
+  left: 1087px;
+  overflow: hidden;
+}
+
+.bantr-layout .bantr-media-container {
+  flex: none;
+  width: 30px;
+  height: 30px;
+  position: relative;
+}
+
+.bantr-layout .bantr-navigation {
+  z-index: 1;
+  background: linear-gradient(#fff0 0% 100%);
+  flex-flow: row;
+  flex: none;
+  place-content: flex-start space-between;
+  align-items: flex-start;
+  height: min-content;
+  padding: 24px 20px;
+  display: flex;
+  position: fixed;
+  top: 20px;
+  left: 0;
+  right: 0;
+  overflow: visible;
+}
+
+.bantr-layout .framer-1sadqxe {
+  flex-flow: row;
+  flex: none;
+  place-content: center flex-start;
+  align-items: center;
+  gap: 10px;
+  width: 184px;
+  height: min-content;
+  padding: 0;
+  display: flex;
+  position: relative;
+  overflow: visible;
+}
+
+.bantr-layout .bantr-home-link,.bantr-layout .bantr-email-link {
+  background-color: #fff;
+  border-radius: 30px;
+  flex: none;
+  width: 48px;
+  height: 48px;
+  text-decoration: none;
+  position: relative;
+  overflow: visible;
+  box-shadow: 0 6px 14px #21222c26;
+}
+
+.bantr-layout .bantr-media-container-2,.bantr-layout .bantr-media-container-5 {
+  aspect-ratio: 1;
+  height: var(--portfolio-aspect-ratio-supported,27px);
+  flex: none;
+  width: 24px;
+  position: absolute;
+  top: calc(52.0833% - 13.5px);
+  left: calc(50% - 12px);
+}
+
+.bantr-layout .bantr-layout-19 {
+  flex-flow: row;
+  flex: none;
+  place-content: center flex-start;
+  align-items: center;
+  gap: 10px;
+  width: min-content;
+  height: min-content;
+  padding: 0;
+  display: flex;
+  position: relative;
+  overflow: visible;
+}
+
+.bantr-layout .bantr-layout-20 {
+  flex-flow: row;
+  flex: none;
+  place-content: center flex-start;
+  align-items: center;
+  gap: 20px;
+  width: min-content;
+  height: min-content;
+  padding: 0;
+  display: flex;
+  position: relative;
+  overflow: visible;
+}
+
+.bantr-layout .bantr-layout-21 {
+  border-radius: 48px;
+  flex: none;
+  width: 48px;
+  height: 48px;
+  position: relative;
+  overflow: visible;
+}
+
+.bantr-layout .bantr-media-container-3 {
+  aspect-ratio: 1;
+  height: var(--portfolio-aspect-ratio-supported,27px);
+  opacity: 0;
+  flex: none;
+  width: 24px;
+  position: absolute;
+  top: calc(50% - 13.5px);
+  left: calc(50% - 12px);
+}
+
+.bantr-layout .bantr-twitter-link {
+  border-radius: 48px;
+  flex: none;
+  width: 48px;
+  height: 48px;
+  text-decoration: none;
+  position: relative;
+  overflow: visible;
+}
+
+.bantr-layout .bantr-media-container-4 {
+  aspect-ratio: 1;
+  height: var(--portfolio-aspect-ratio-supported,27px);
+  flex: none;
+  width: 24px;
+  position: absolute;
+  top: calc(50% - 13.5px);
+  left: calc(50% - 12px);
+}
+
+@supports (background:-webkit-named-image(i)) and (not (scale:1)) {
+  .bantr-layout .bantr-background,.bantr-layout .bantr-body-2,.bantr-layout .bantr-heading,.bantr-layout .bantr-top-content,.bantr-layout .framer-1bmxtun,.bantr-layout .bantr-layout-3,.bantr-layout .bantr-layout-5,.bantr-layout .framer-gckvlo,.bantr-layout .bantr-layout-6,.bantr-layout .bantr-team-and-role,.bantr-layout .bantr-layout-8,.bantr-layout .bantr-layout-10,.bantr-layout .bantr-layout-12,.bantr-layout .bantr-layout-13,.bantr-layout .bantr-layout-14,.bantr-layout .bantr-layout-15,.bantr-layout .bantr-sneak-peek-link,.bantr-layout .bantr-layout-18,.bantr-layout .framer-1sadqxe,.bantr-layout .bantr-layout-19,.bantr-layout .bantr-layout-20 {
+    gap: 0;
+  }
+
+  .bantr-layout .bantr-background>*,.bantr-layout .bantr-layout-13>* {
+    margin: 0;
+    margin-top: 60px;
+    margin-bottom: 60px;
+  }
+
+  .bantr-layout .bantr-background>:first-child,.bantr-layout .bantr-body-2>:first-child,.bantr-layout .bantr-heading>:first-child,.bantr-layout .bantr-top-content>:first-child,.bantr-layout .framer-gckvlo>:first-child,.bantr-layout .bantr-layout-6>:first-child,.bantr-layout .bantr-layout-8>:first-child,.bantr-layout .bantr-layout-10>:first-child,.bantr-layout .bantr-layout-12>:first-child,.bantr-layout .bantr-layout-13>:first-child,.bantr-layout .bantr-layout-14>:first-child,.bantr-layout .bantr-layout-15>:first-child,.bantr-layout .bantr-sneak-peek-link>:first-child {
+    margin-top: 0;
+  }
+
+  .bantr-layout .bantr-background>:last-child,.bantr-layout .bantr-body-2>:last-child,.bantr-layout .bantr-heading>:last-child,.bantr-layout .bantr-top-content>:last-child,.bantr-layout .framer-gckvlo>:last-child,.bantr-layout .bantr-layout-6>:last-child,.bantr-layout .bantr-layout-8>:last-child,.bantr-layout .bantr-layout-10>:last-child,.bantr-layout .bantr-layout-12>:last-child,.bantr-layout .bantr-layout-13>:last-child,.bantr-layout .bantr-layout-14>:last-child,.bantr-layout .bantr-layout-15>:last-child,.bantr-layout .bantr-sneak-peek-link>:last-child {
+    margin-bottom: 0;
+  }
+
+  .bantr-layout .bantr-body-2>* {
+    margin: 80px 0;
+  }
+
+  .bantr-layout .bantr-heading>* {
+    margin: 18px 0;
+  }
+
+  .bantr-layout .bantr-top-content>* {
+    margin: 25px 0;
+  }
+
+  .bantr-layout .framer-1bmxtun>* {
+    margin: 0;
+  }
+
+  .bantr-layout .framer-1bmxtun>:first-child,.bantr-layout .bantr-layout-3>:first-child,.bantr-layout .bantr-layout-5>:first-child,.bantr-layout .bantr-team-and-role>:first-child,.bantr-layout .bantr-layout-18>:first-child,.bantr-layout .framer-1sadqxe>:first-child,.bantr-layout .bantr-layout-19>:first-child,.bantr-layout .bantr-layout-20>:first-child {
+    margin-left: 0;
+  }
+
+  .bantr-layout .framer-1bmxtun>:last-child,.bantr-layout .bantr-layout-3>:last-child,.bantr-layout .bantr-layout-5>:last-child,.bantr-layout .bantr-team-and-role>:last-child,.bantr-layout .bantr-layout-18>:last-child,.bantr-layout .framer-1sadqxe>:last-child,.bantr-layout .bantr-layout-19>:last-child,.bantr-layout .bantr-layout-20>:last-child {
+    margin-right: 0;
+  }
+
+  .bantr-layout .bantr-layout-3>* {
+    margin: 0 20px;
+  }
+
+  .bantr-layout .bantr-layout-5>* {
+    margin: 0 8px;
+  }
+
+  .bantr-layout .framer-gckvlo>*,.bantr-layout .bantr-layout-8>*,.bantr-layout .bantr-layout-10>*,.bantr-layout .bantr-layout-12>* {
+    margin: 4px 0;
+  }
+
+  .bantr-layout .bantr-layout-6>* {
+    margin: 6px 0;
+  }
+
+  .bantr-layout .bantr-team-and-role>* {
+    margin: 0 74px;
+  }
+
+  .bantr-layout .bantr-layout-14>* {
+    margin: 26px 0;
+  }
+
+  .bantr-layout .bantr-layout-15>* {
+    margin: 5.5px 0;
+  }
+
+  .bantr-layout .bantr-sneak-peek-link>* {
+    margin: 14px 0;
+  }
+
+  .bantr-layout .bantr-layout-18>*,.bantr-layout .framer-1sadqxe>*,.bantr-layout .bantr-layout-19>* {
+    margin: 0 5px;
+  }
+
+  .bantr-layout .bantr-layout-20>* {
+    margin: 0 10px;
+  }
+}
